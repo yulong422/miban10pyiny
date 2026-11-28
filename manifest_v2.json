@@ -1,0 +1,39 @@
+{
+  "item": {
+    "id": "979862873911",
+    "restype": "watchface",
+    "name": "yiny图标包",
+    "description": "一个基于chaos的简约图标包\n开启系统模糊可以达到更好效果",
+    "preview": [
+      "media/retouch_2026112814065806.jpg",
+      "media/Chaos-Shot-20261128-01.png",
+      "media/Chaos-Shot-20261128-02.png"
+    ],
+    "icon": "media/xiaomi_wearable.png",
+    "cover": "media/retouch_2026112814053858.jpg",
+    "author": [
+      {
+        "name": "18850970078",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.1.7",
+      "file_name": "downloads/阴影.bin",
+      "versionCode": 65799
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "979820260926"
+        }
+      ]
+    }
+  }
+}
